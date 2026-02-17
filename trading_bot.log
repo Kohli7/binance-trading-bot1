@@ -1,0 +1,9 @@
+2026-02-17T10:40:03.965508+0530 | ERROR | Order failed: APIError(code=-2014): API-key format invalid.
+2026-02-17 12:00:48.058 | INFO     | __main__:trade:19 - Request: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.001, price=None
+2026-02-17 12:01:23.813 | INFO     | __main__:main:19 - Request: BTCUSDT BUY MARKET 0.001 None
+2026-02-17 12:06:38.470 | INFO     | __main__:main:19 - Request: BTCUSDT BUY MARKET 0.001 None
+2026-02-17 12:06:39.069 | INFO     | bot.orders:place_order:38 - Order placed successfully: {}
+2026-02-17 12:06:39.069 | INFO     | __main__:main:29 - Response: {}
+2026-02-17 12:09:56.552 | INFO     | bot.orders:place_order:38 - Order placed successfully: {}
+2026-02-17 12:10:55.005 | INFO     | bot.orders:place_order:38 - Order placed successfully: {}
+2026-02-17 12:11:06.324 | INFO     | bot.orders:place_order:38 - Order placed successfully: {}
